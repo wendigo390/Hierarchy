@@ -1,0 +1,29 @@
+{
+    "entries": [
+        {
+            "playerName": "QUEPE",
+            "driftScore": 44229.8125,
+            "lapTime": 414.8522033691406
+        },
+        {
+            "playerName": "NIKOL",
+            "driftScore": 14707.0703125,
+            "lapTime": 168.91783142089845
+        },
+        {
+            "playerName": "JEFRY",
+            "driftScore": 3558.286376953125,
+            "lapTime": 69.43646240234375
+        },
+        {
+            "playerName": "PABLO",
+            "driftScore": 2108.2177734375,
+            "lapTime": 67.82142639160156
+        },
+        {
+            "playerName": "PAPUS",
+            "driftScore": 3434.759765625,
+            "lapTime": 136.64418029785157
+        }
+    ]
+}
